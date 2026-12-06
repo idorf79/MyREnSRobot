@@ -4,6 +4,12 @@ This folder contains prototypes made in the Arduino IDE.
 
 In Arduino IDE, set Board to: "LoLin S3 Mini"
 
+To install this board:
+
+- add 'https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_dev_index.json' to the 'Additional board manager URLs'. 
+- add 'esp32' from 'espressif' (version 3.3.13) via the board manager.
+
+
 Versions for libraries etc. are (sometimes) mentioned in the `.ino` files.
 
 Needed libraries: 
