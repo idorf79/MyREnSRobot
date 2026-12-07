@@ -8,14 +8,13 @@ See: https://micro.ros.org/docs/tutorials/core/first_application_linux/
 
 
 ```
-mkdir ~/micro_ros_agent_ws/src
+mkdir -p ~/micro_ros_agent_ws/src
 cd ~/micro_ros_agent_ws/src
 
 git clone -b jazzy git@github.com:micro-ROS/micro-ROS-Agent.git
+git clone -b jazzy git@github.com:micro-ROS/micro_ros_msgs.git
 
 cd ..
-
-rosdep install -i --from-path src --rosdistro jazzy -y
 
 colcon build
 
