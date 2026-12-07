@@ -2,7 +2,7 @@
 
 ## Build Micro ROS agent
 #TODO: How to build the ROS agent
-See: https://github.com/micro-ROS/micro-ROS-Agent/tree/humble
+See: https://github.com/micro-ROS/micro-ROS-Agent/tree/jazzy
 See: https://micro.ros.org/docs/concepts/build_system/
 See: https://micro.ros.org/docs/tutorials/core/first_application_linux/
 
