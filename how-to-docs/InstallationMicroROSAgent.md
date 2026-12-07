@@ -1,7 +1,7 @@
 # MicroROS Agent
 
 ## Build Micro ROS agent
-#TODO: How to build the ROS agent
+
 See: https://github.com/micro-ROS/micro-ROS-Agent/tree/jazzy
 See: https://micro.ros.org/docs/concepts/build_system/
 See: https://micro.ros.org/docs/tutorials/core/first_application_linux/
@@ -22,14 +22,20 @@ colcon build
 ```
 
 ## Run the micro_ros_agent
-#TODO: How to Run the Micro ROS agent
 
 ```
 source ~/micro_ros_agent_ws/install/setup.bash
 ```
 
+Using ethernet (cable or Wifi):
 ```
 ros2 run micro_ros_agent micro_ros_agent udp4 --port 8888 -v6
+```
+
+Using serial:
+
+```
+ros2 run micro_ros_agent micro_ros_agent serial --dev /dev/ttyUSB0 -v6
 ```
 
 
