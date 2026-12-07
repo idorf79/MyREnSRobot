@@ -1,0 +1,50 @@
+# MicroROS Agent
+
+## Build Micro ROS agent
+#TODO: How to build the ROS agent
+See: https://github.com/micro-ROS/micro-ROS-Agent/tree/humble
+See: https://micro.ros.org/docs/concepts/build_system/
+See: https://micro.ros.org/docs/tutorials/core/first_application_linux/
+
+
+```
+mkdir ~/micro_ros_agent_ws/src
+cd ~/micro_ros_agent_ws/src
+
+git clone -b jazzy git@github.com:micro-ROS/micro-ROS-Agent.git
+
+cd ..
+
+rosdep install -i --from-path src --rosdistro jazzy -y
+
+colcon build
+
+```
+
+## Run the micro_ros_agent
+#TODO: How to Run the Micro ROS agent
+
+```
+source ~/micro_ros_agent_ws/install/setup.bash
+```
+
+```
+ros2 run micro_ros_agent micro_ros_agent udp4 --port 8888 -v6
+```
+
+
+## If agent doesn't work?
+See: https://hub.docker.com/r/microros/micro-ros-agent
+
+[Install Docker](Install_docker.md)
+
+Start agent:
+```
+docker run -it --rm --net=host microros/micro-ros-agent:jazzy udp4 -p 8888
+```
+
+Or
+
+```
+docker run -it --rm microros/micro-ros-agent:jazzy serial --dev /dev/ttyUSB0 -b 921600 -v4
+```
