@@ -96,9 +96,7 @@ ros2 run open_manipulator_controller example_client
 
 ```bash
 # CLI test
-ros2 action send_goal /move_to_position \
-  open_manipulator_controller/action/MoveToPosition \
-  "{position_name: 'pick_front', duration: 2.5}"
+ros2 action send_goal /move_to_position open_manipulator_controller/action/MoveToPosition "{position_name: 'pick_front', duration: 2.5}"
 ```
 
 ---
@@ -112,9 +110,7 @@ ros2 action send_goal /move_to_position \
 | `effort` | `float64` | 0.0–1.0 (reserved for future use) |
 
 ```bash
-ros2 action send_goal /gripper_control \
-  open_manipulator_controller/action/GripperControl \
-  "{command: 'open', effort: 1.0}"
+ros2 action send_goal /gripper_control open_manipulator_controller/action/GripperControl "{command: 'open', effort: 1.0}"
 ```
 
 ---
