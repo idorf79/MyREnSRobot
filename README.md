@@ -40,6 +40,9 @@ ros2 run nav2_map_server map_saver_cli -f my_map --ros-args -p save_map_timeout:
 
 ### Start Navigation using the saved map
 
+Note: 'slam.launch.py' should be stopped as it will interfere with the '/map/' topic.
+
+
 ```bash
 ros2 launch linorobot2_navigation navigation.launch.py sim:=true rviz:=true map:=/tmp/my_map.yaml
 ```
