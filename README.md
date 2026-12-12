@@ -62,3 +62,21 @@ ros2 action send_goal /navigate_to_pose nav2_msgs/action/NavigateToPose 'pose:
       w: 0.0
 ' --feedback
 ```
+
+
+```bash
+ros2 action send_goal /navigate_to_pose nav2_msgs/action/NavigateToPose 'pose:
+  header:
+    frame_id: map
+  pose:
+    position:
+      x: 20.0
+      y: 3.0
+      z: 0.0
+    orientation:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 0.0
+' --feedback
+```
