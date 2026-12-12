@@ -57,10 +57,14 @@ source install/setup.bash
 # Terminal 1 – robot bringup (real hardware)
 ros2 launch open_manipulator_x open_manipulator_x.launch.py
 
-# Terminal 2 – controller
+
+# Terminal 2 - MoveIt Stack
+ros2 launch open_manipulator_moveit_config open_manipulator_x_moveit.launch.py start_rviz:=false
+
+# Terminal 4 – controller
 ros2 launch open_manipulator_controller arm_controller.launch.py
 
-# Terminal 3 – demo client (pick-and-place sequence)
+# Terminal 5 – demo client (pick-and-place sequence)
 ros2 run open_manipulator_controller example_client
 ```
 
